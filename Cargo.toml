@@ -1,0 +1,15 @@
+[package]
+name = "clipboard-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["CLI User"]
+description = "A CLI tool to copy command output to clipboard"
+license = "MIT"
+
+[[bin]]
+name = "clipboard"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+atty = "0.2"
